@@ -1,4 +1,9 @@
 Hola
 Segunda linea
+<<<<<<< HEAD
 Cambio en rama
 practicando commit en github
+=======
+>>>>>>> 780195e (Agrego segunda linea)
+Otra linea
+Línea desde un PR
