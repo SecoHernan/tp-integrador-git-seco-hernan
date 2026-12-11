@@ -1,24 +1,19 @@
-# Nombre del proyecto
+# Práctica de Git y Github
 
-Descripción breve en una o dos frases: qué hace el proyecto y para quién es.
+## Descripción
+Repositorio de práctica donde aplico los cambios básicos y avanzados de Git y el trabajo con Github.
 
-## Requisitos
+## Objetivo
+Practicar Git y Github: commits, ramas, fusiones, conflictos, issues y pull requests.
 
-Qué necesita tener instalado quien lo use.
-
-## Instalación
-
-Pasos para dejarlo funcionando, uno por línea.
-
-## Cómo usarlo
-
-Un ejemplo simple de uso.
-
-## Cómo contribuir
-
-Hacé un fork, creá una rama, subí tus cambios y abrí un pull request.
+## Estructura del repositorio
+-README.md: este documento.
+-proyecto/: carpeta con los archivos de práctica.
+-conflicto.txt: archivo usado para practicar conflictos.
 
 ## Autor
+Hernán Seco
 
-Tu nombre y tu correo.
+## Estado del proyecto
+En desarrollo.
 
